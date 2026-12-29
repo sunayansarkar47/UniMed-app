@@ -1,0 +1,15 @@
+{
+  "appId": "com.unimed.bangladesh",
+  "appName": "UniMed",
+  "webDir": "public",
+  "server": {
+    "url": "https://unimed-hazel.vercel.app",
+    "androidScheme": "https",
+    "cleartext": false
+  },
+  "android": {
+    "backgroundColor": "#070d19",
+    "allowMixedContent": false,
+    "captureInput": true
+  }
+}
